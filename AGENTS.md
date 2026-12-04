@@ -8,3 +8,4 @@
 - UI text: plain short sentences, no em dashes or en dashes.
 - Every screen must work with the keyboard open, at the largest font size, in Amharic, on a 360px-wide phone, and in light and dark mode.
 - Never run git stash, git reset, git checkout -- or anything that discards or hides uncommitted work. If a clean working tree is needed, commit the work to a WIP branch first and tell the user.
+- Follow docs/UX_PRINCIPLES.md (15 UX laws) for every screen and UI change. When a UX law conflicts with survivor safety, safety wins.
